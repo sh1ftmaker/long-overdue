@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Long Overdue</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="description" content="A five-minute PS1-style comedy about a vampire, a library book, and 312 years of late fees.">
+<meta property="og:title" content="Long Overdue">
+<meta property="og:description" content="A vampire has one hour until sunrise to return a library book. It is 312 years late.">
+<meta name="theme-color" content="#08060f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%23180c28'/><path d='M3 3h10v10H3z' fill='%23b0203a'/><path d='M4 11h8v1H4z' fill='%23f4e8c8'/><path d='M6 5h1v3H6zM9 5h1v3H9z' fill='%23fff'/></svg>">
+<style>
+html,body{margin:0;height:100%;background:#08060f;overflow:hidden;overscroll-behavior:none;position:fixed;inset:0}
+canvas{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated;image-rendering:crisp-edges;image-rendering:pixelated;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+#safe{position:absolute;visibility:hidden;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+#err{position:absolute;inset:0;color:#f4e8c8;font:16px monospace;padding:2em;white-space:pre-wrap;display:none}
+</style>
+</head>
+<body>
+<canvas id="gl"></canvas><canvas id="ui" aria-label="Long Overdue, a game about a vampire returning a library book"></canvas>
+<div id="safe"></div><div id="err"></div>
+<noscript style="color:#fff">This castle runs on JavaScript.</noscript>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
